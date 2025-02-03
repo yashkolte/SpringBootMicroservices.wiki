@@ -4,23 +4,6 @@ This wiki provides comprehensive documentation for the Spring Cloud Microservice
 
 ---
 
-## Table of Contents
-
-1. [[Overview](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#overview)](#overview)
-2. [[Architecture](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#architecture)](#architecture)
-3. [[Prerequisites](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#prerequisites)](#prerequisites)
-4. [[Services](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#services)](#services)
-   - [[Eureka Server](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#eureka-server)](#eureka-server)
-   - [[API Gateway](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#api-gateway)](#api-gateway)
-   - [[User Service](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#user-service)](#user-service)
-   - [[Spring Boot Admin](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#spring-boot-admin)](#spring-boot-admin)
-5. [[Setup Instructions](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#setup-instructions)](#setup-instructions)
-6. [[Configuration](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#configuration)](#configuration)
-7. [[Troubleshooting](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#troubleshooting)](#troubleshooting)
-8. [[FAQs](https://chatgpt.com/c/6799f222-34e4-800d-be54-e60c754c0ca6#faqs)](#faqs)
-
----
-
 ## Overview
 
 The Spring Cloud Microservices project demonstrates how to build a scalable and distributed architecture using the following technologies:
